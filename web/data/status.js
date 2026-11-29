@@ -1,5 +1,5 @@
 window.SCHOOL_STATUS = {
-  "last_checked_at": "2026-11-29 15:25",
+  "last_checked_at": "2026-11-29 16:25",
   "last_changed_at": "2026-11-27 18:25",
   "total": 113
 };
